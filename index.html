@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Escritores Salvadoreños</title>
+    <style>
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background-color: #f4f4f9;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #005f73;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .contenedor {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            margin: 30px;
+            gap: 20px;
+        }
+
+        .tarjeta {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            width: 300px;
+            overflow: hidden;
+            transition: transform 0.2s ease-in-out;
+        }
+
+        .tarjeta:hover {
+            transform: scale(1.03);
+        }
+
+        .tarjeta img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .tarjeta h2 {
+            color: #005f73;
+            text-align: center;
+            margin-top: 10px;
+        }
+
+        .tarjeta p {
+            padding: 0 15px 15px 15px;
+            text-align: justify;
+        }
+
+        footer {
+            background-color: #005f73;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Grandes Escritores Salvadoreños</h1>
+        <p>Infografía sobre tres autores que marcaron la literatura de El Salvador</p>
+    </header>
+
+    <section class="contenedor">
+        <!-- Roque Dalton -->
+        <div class="tarjeta">
+            <img src="img/012021-Roque-Dalton-01.jpg" alt="Roque Dalton">
+            <h2>Roque Dalton</h2>
+            <p><strong>Infografía:</strong> Roque Dalton (1935–1975) fue poeta, ensayista y revolucionario salvadoreño. Es considerado una de las voces más importantes de la poesía latinoamericana del siglo XX.</p>
+            <p><strong>Prólogo:</strong> Su obra mezcla lo político, lo social y lo personal con un tono irónico y crítico. Su poesía es una denuncia contra la injusticia y una defensa de la esperanza.</p>
+            <p><strong>Fama:</strong> Su libro más famoso, <em>"Taberna y otros lugares"</em>, se convirtió en un referente por su estilo rebelde y comprometido con la lucha del pueblo.</p>
+        </div>
+
+        <!-- Claudia Lars -->
+        <div class="tarjeta">
+            <img src="img/claudia lars.jpg" alt="Claudia Lars">
+            <h2>Claudia Lars</h2>
+            <p><strong>Infografía:</strong> Claudia Lars (1899–1974), seudónimo de Margarita del Carmen Brannon Vega, fue una destacada poeta salvadoreña reconocida por su sensibilidad y lirismo.</p>
+            <p><strong>Prólogo:</strong> Su poesía explora el amor, la maternidad, la naturaleza y la identidad femenina con una voz delicada pero firme.</p>
+            <p><strong>Fama:</strong> Su obra <em>"Tierra de Infancia"</em> la consagró como una de las poetas más queridas por su sinceridad emocional y belleza expresiva.</p>
+        </div>
+
+        <!-- Salarrué -->
+        <div class="tarjeta">
+            <img src="img/Salarrue_joven.jpg" alt="Salarrué">
+            <h2>Salarrué</h2>
+            <p><strong>Infografía:</strong> Salvador Salazar Arrué (1899–1975), conocido como Salarrué, fue narrador, pintor y diplomático. Es una figura clave del costumbrismo salvadoreño.</p>
+            <p><strong>Prólogo:</strong> En sus relatos combina el habla popular con un profundo respeto por las tradiciones y la espiritualidad campesina.</p>
+            <p><strong>Fama:</strong> Su libro <em>"Cuentos de barro"</em> es una joya de la literatura latinoamericana que retrata la vida del campo salvadoreño con ternura y realismo.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Infografía Literaria Salvadoreña - Elaborado por [Y. QUINTANILA MELARA G-1-1]</p>
+    </footer>
+</body>
+</html>
